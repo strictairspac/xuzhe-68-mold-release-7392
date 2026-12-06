@@ -1,0 +1,797 @@
+{
+  "startedAt": "2026-12-06T12:00:59.977Z",
+  "phases": {
+    "main": {
+      "ledger": "/tmp/peimao-ledgers/main.json",
+      "concurrentFirstSubmit": {
+        "jia": {
+          "ok": true,
+          "status": "claimed",
+          "claimId": "CLM-F843859F",
+          "key": "PEIMAO-20261206-JIA-WIDE",
+          "window": "甲模领件窗口（窗口甲）",
+          "piece": "wide",
+          "pieceName": "宽件",
+          "mold": "jia",
+          "moldName": "甲模",
+          "at": "2026-12-06T12:01:00.008Z",
+          "deducted": 1,
+          "remaining": 0,
+          "profileVersion": 1,
+          "profileHash": "sha256:a901bc4b6590c86afb528486",
+          "profileSnapshot": {
+            "version": 1,
+            "hash": "sha256:a901bc4b6590c86afb528486",
+            "reviewed": true,
+            "reviewedBy": "实测轮廓基线复核",
+            "reviewedAt": "2026-12-06T12:00:59.990Z",
+            "reviewNote": "任务书实测轮廓结论有效，作为本次配模依据",
+            "contour": {
+              "sku": "wide",
+              "name": "宽件",
+              "direction": "指定方向（工作台选定的拔模方向）",
+              "measured": "实测轮廓：宽轮廓仅能通过甲模开口沿指定方向抽出；乙模对应段存在单侧卡口，宽件不能过乙",
+              "fit": {
+                "jia": true,
+                "yi": false
+              },
+              "scratch": {
+                "jia": "marks",
+                "yi": "unknown"
+              },
+              "deliverableWithJia": true
+            }
+          },
+          "consequence": "甲模用宽件可交样，但会留擦痕；送展前须检查处置",
+          "replay": false
+        },
+        "yi": {
+          "ok": true,
+          "status": "claimed",
+          "claimId": "CLM-F6D1DE9F",
+          "key": "PEIMAO-20261206-YI-THIN",
+          "window": "乙模领件窗口（窗口乙）",
+          "piece": "thin",
+          "pieceName": "细件",
+          "mold": "yi",
+          "moldName": "乙模",
+          "at": "2026-12-06T12:01:00.031Z",
+          "deducted": 1,
+          "remaining": 0,
+          "profileVersion": 1,
+          "profileHash": "sha256:024adf9c0f8e0b0aac7d7217",
+          "profileSnapshot": {
+            "version": 1,
+            "hash": "sha256:024adf9c0f8e0b0aac7d7217",
+            "reviewed": true,
+            "reviewedBy": "实测轮廓基线复核",
+            "reviewedAt": "2026-12-06T12:00:59.990Z",
+            "reviewNote": "任务书实测轮廓结论有效，作为本次配模依据",
+            "contour": {
+              "sku": "thin",
+              "name": "细件",
+              "direction": "指定方向（工作台选定的拔模方向）",
+              "measured": "实测轮廓：沿指定方向各截面逐层顺畅外扩，左右缘无向中心收回的卡口，两模均可抽出",
+              "fit": {
+                "jia": true,
+                "yi": true
+              },
+              "scratch": {
+                "jia": "none",
+                "yi": "none"
+              }
+            }
+          },
+          "consequence": "细件沿指定方向抽出，不留擦痕",
+          "replay": false
+        }
+      },
+      "sameKeyRetry": {
+        "jia": {
+          "ok": true,
+          "status": "claimed",
+          "claimId": "CLM-F843859F",
+          "key": "PEIMAO-20261206-JIA-WIDE",
+          "window": "甲模领件窗口（窗口甲）",
+          "piece": "wide",
+          "pieceName": "宽件",
+          "mold": "jia",
+          "moldName": "甲模",
+          "at": "2026-12-06T12:01:00.008Z",
+          "deducted": 1,
+          "remaining": 0,
+          "profileVersion": 1,
+          "profileHash": "sha256:a901bc4b6590c86afb528486",
+          "profileSnapshot": {
+            "version": 1,
+            "hash": "sha256:a901bc4b6590c86afb528486",
+            "reviewed": true,
+            "reviewedBy": "实测轮廓基线复核",
+            "reviewedAt": "2026-12-06T12:00:59.990Z",
+            "reviewNote": "任务书实测轮廓结论有效，作为本次配模依据",
+            "contour": {
+              "sku": "wide",
+              "name": "宽件",
+              "direction": "指定方向（工作台选定的拔模方向）",
+              "measured": "实测轮廓：宽轮廓仅能通过甲模开口沿指定方向抽出；乙模对应段存在单侧卡口，宽件不能过乙",
+              "fit": {
+                "jia": true,
+                "yi": false
+              },
+              "scratch": {
+                "jia": "marks",
+                "yi": "unknown"
+              },
+              "deliverableWithJia": true
+            }
+          },
+          "consequence": "甲模用宽件可交样，但会留擦痕；送展前须检查处置",
+          "replay": true,
+          "replayedAt": "2026-12-06T12:01:00.049Z"
+        },
+        "yi": {
+          "ok": true,
+          "status": "claimed",
+          "claimId": "CLM-F6D1DE9F",
+          "key": "PEIMAO-20261206-YI-THIN",
+          "window": "乙模领件窗口（窗口乙）",
+          "piece": "thin",
+          "pieceName": "细件",
+          "mold": "yi",
+          "moldName": "乙模",
+          "at": "2026-12-06T12:01:00.031Z",
+          "deducted": 1,
+          "remaining": 0,
+          "profileVersion": 1,
+          "profileHash": "sha256:024adf9c0f8e0b0aac7d7217",
+          "profileSnapshot": {
+            "version": 1,
+            "hash": "sha256:024adf9c0f8e0b0aac7d7217",
+            "reviewed": true,
+            "reviewedBy": "实测轮廓基线复核",
+            "reviewedAt": "2026-12-06T12:00:59.990Z",
+            "reviewNote": "任务书实测轮廓结论有效，作为本次配模依据",
+            "contour": {
+              "sku": "thin",
+              "name": "细件",
+              "direction": "指定方向（工作台选定的拔模方向）",
+              "measured": "实测轮廓：沿指定方向各截面逐层顺畅外扩，左右缘无向中心收回的卡口，两模均可抽出",
+              "fit": {
+                "jia": true,
+                "yi": true
+              },
+              "scratch": {
+                "jia": "none",
+                "yi": "none"
+              }
+            }
+          },
+          "consequence": "细件沿指定方向抽出，不留擦痕",
+          "replay": true,
+          "replayedAt": "2026-12-06T12:01:00.065Z"
+        }
+      },
+      "finalSummary": {
+        "ok": true,
+        "ledger": "/tmp/peimao-ledgers/main.json",
+        "pieces": [
+          {
+            "sku": "thin",
+            "name": "细件",
+            "qty": 1,
+            "available": 0,
+            "profileVersion": 1,
+            "profileHash": "sha256:024adf9c0f8e0b0aac7d7217",
+            "reviewed": true
+          },
+          {
+            "sku": "wide",
+            "name": "宽件",
+            "qty": 1,
+            "available": 0,
+            "profileVersion": 1,
+            "profileHash": "sha256:a901bc4b6590c86afb528486",
+            "reviewed": true
+          }
+        ],
+        "claims": [
+          {
+            "claimId": "CLM-F843859F",
+            "key": "PEIMAO-20261206-JIA-WIDE",
+            "window": "甲模领件窗口（窗口甲）",
+            "piece": "wide",
+            "mold": "jia",
+            "at": "2026-12-06T12:01:00.008Z",
+            "profileHash": "sha256:a901bc4b6590c86afb528486",
+            "profileVersion": 1
+          },
+          {
+            "claimId": "CLM-F6D1DE9F",
+            "key": "PEIMAO-20261206-YI-THIN",
+            "window": "乙模领件窗口（窗口乙）",
+            "piece": "thin",
+            "mold": "yi",
+            "at": "2026-12-06T12:01:00.031Z",
+            "profileHash": "sha256:024adf9c0f8e0b0aac7d7217",
+            "profileVersion": 1
+          }
+        ],
+        "idempotentKeys": [
+          "PEIMAO-20261206-JIA-WIDE",
+          "PEIMAO-20261206-YI-THIN"
+        ],
+        "events": [
+          {
+            "at": "2026-12-06T12:01:00.008Z",
+            "type": "claim_ok",
+            "claimId": "CLM-F843859F",
+            "key": "PEIMAO-20261206-JIA-WIDE",
+            "window": "甲模领件窗口（窗口甲）",
+            "piece": "wide",
+            "mold": "jia"
+          },
+          {
+            "at": "2026-12-06T12:01:00.031Z",
+            "type": "claim_ok",
+            "claimId": "CLM-F6D1DE9F",
+            "key": "PEIMAO-20261206-YI-THIN",
+            "window": "乙模领件窗口（窗口乙）",
+            "piece": "thin",
+            "mold": "yi"
+          }
+        ]
+      }
+    },
+    "raceSamePiece": {
+      "ledger": "/tmp/peimao-ledgers/race.json",
+      "windowA": {
+        "ok": true,
+        "status": "claimed",
+        "claimId": "CLM-0BC124D6",
+        "key": "RACE-WIN-A-THIN",
+        "window": "争抢窗口A",
+        "piece": "thin",
+        "pieceName": "细件",
+        "mold": "jia",
+        "moldName": "甲模",
+        "at": "2026-12-06T12:01:00.112Z",
+        "deducted": 1,
+        "remaining": 0,
+        "profileVersion": 1,
+        "profileHash": "sha256:024adf9c0f8e0b0aac7d7217",
+        "profileSnapshot": {
+          "version": 1,
+          "hash": "sha256:024adf9c0f8e0b0aac7d7217",
+          "reviewed": true,
+          "reviewedBy": "实测轮廓基线复核",
+          "reviewedAt": "2026-12-06T12:01:00.096Z",
+          "reviewNote": "任务书实测轮廓结论有效，作为本次配模依据",
+          "contour": {
+            "sku": "thin",
+            "name": "细件",
+            "direction": "指定方向（工作台选定的拔模方向）",
+            "measured": "实测轮廓：沿指定方向各截面逐层顺畅外扩，左右缘无向中心收回的卡口，两模均可抽出",
+            "fit": {
+              "jia": true,
+              "yi": true
+            },
+            "scratch": {
+              "jia": "none",
+              "yi": "none"
+            }
+          }
+        },
+        "consequence": "细件沿指定方向抽出，不留擦痕",
+        "replay": false
+      },
+      "windowB": {
+        "ok": false,
+        "code": "PIECE_ALREADY_CLAIMED",
+        "message": "「细件」已归甲模（凭证 CLM-0BC124D6），一件只归一模",
+        "key": "RACE-WIN-B-THIN",
+        "window": "争抢窗口B",
+        "piece": "thin",
+        "pieceName": "细件",
+        "mold": "yi",
+        "moldName": "乙模",
+        "holderClaimId": "CLM-0BC124D6"
+      },
+      "loserRetry": {
+        "ok": false,
+        "code": "PIECE_ALREADY_CLAIMED",
+        "message": "「细件」已归甲模（凭证 CLM-0BC124D6），一件只归一模",
+        "key": "RACE-WIN-B-THIN",
+        "window": "争抢窗口B",
+        "piece": "thin",
+        "pieceName": "细件",
+        "mold": "yi",
+        "moldName": "乙模",
+        "holderClaimId": "CLM-0BC124D6"
+      },
+      "finalSummary": {
+        "ok": true,
+        "ledger": "/tmp/peimao-ledgers/race.json",
+        "pieces": [
+          {
+            "sku": "thin",
+            "name": "细件",
+            "qty": 1,
+            "available": 0,
+            "profileVersion": 1,
+            "profileHash": "sha256:024adf9c0f8e0b0aac7d7217",
+            "reviewed": true
+          },
+          {
+            "sku": "wide",
+            "name": "宽件",
+            "qty": 1,
+            "available": 1,
+            "profileVersion": 1,
+            "profileHash": "sha256:a901bc4b6590c86afb528486",
+            "reviewed": true
+          }
+        ],
+        "claims": [
+          {
+            "claimId": "CLM-0BC124D6",
+            "key": "RACE-WIN-A-THIN",
+            "window": "争抢窗口A",
+            "piece": "thin",
+            "mold": "jia",
+            "at": "2026-12-06T12:01:00.112Z",
+            "profileHash": "sha256:024adf9c0f8e0b0aac7d7217",
+            "profileVersion": 1
+          }
+        ],
+        "idempotentKeys": [
+          "RACE-WIN-A-THIN"
+        ],
+        "events": [
+          {
+            "at": "2026-12-06T12:01:00.112Z",
+            "type": "claim_ok",
+            "claimId": "CLM-0BC124D6",
+            "key": "RACE-WIN-A-THIN",
+            "window": "争抢窗口A",
+            "piece": "thin",
+            "mold": "jia"
+          },
+          {
+            "at": "2026-12-06T12:01:00.135Z",
+            "type": "claim_conflict",
+            "key": "RACE-WIN-B-THIN",
+            "window": "争抢窗口B",
+            "piece": "thin",
+            "mold": "yi",
+            "holder": "CLM-0BC124D6"
+          },
+          {
+            "at": "2026-12-06T12:01:00.153Z",
+            "type": "claim_conflict",
+            "key": "RACE-WIN-B-THIN",
+            "window": "争抢窗口B",
+            "piece": "thin",
+            "mold": "yi",
+            "holder": "CLM-0BC124D6"
+          }
+        ]
+      }
+    },
+    "reviewGateAndSnapshot": {
+      "ledger": "/tmp/peimao-ledgers/gate.json",
+      "profileChanged": {
+        "ok": true,
+        "action": "set-profile",
+        "piece": "thin",
+        "name": "细件",
+        "profileVersion": 2,
+        "profileHash": "sha256:1de1fc1de40e6760288f70d1",
+        "reviewed": false
+      },
+      "claimBlockedBeforeReview": {
+        "ok": false,
+        "code": "SECTION_NEEDS_REVIEW",
+        "message": "「细件」截面已改过（v2）尚未复核，须先在拔模校核复核签发后再领件",
+        "key": "GATE-THIN-AFTER-REVIEW",
+        "window": "乙模领件窗口（截面复核后）",
+        "piece": "thin",
+        "pieceName": "细件",
+        "mold": "yi",
+        "moldName": "乙模",
+        "profileVersion": 2,
+        "profileHash": "sha256:1de1fc1de40e6760288f70d1"
+      },
+      "blockedRetry": {
+        "ok": false,
+        "code": "SECTION_NEEDS_REVIEW",
+        "message": "「细件」截面已改过（v2）尚未复核，须先在拔模校核复核签发后再领件",
+        "key": "GATE-THIN-AFTER-REVIEW",
+        "window": "乙模领件窗口（截面复核后）",
+        "piece": "thin",
+        "pieceName": "细件",
+        "mold": "yi",
+        "moldName": "乙模",
+        "profileVersion": 2,
+        "profileHash": "sha256:1de1fc1de40e6760288f70d1"
+      },
+      "summaryWhileBlocked": {
+        "ok": true,
+        "ledger": "/tmp/peimao-ledgers/gate.json",
+        "pieces": [
+          {
+            "sku": "thin",
+            "name": "细件",
+            "qty": 1,
+            "available": 1,
+            "profileVersion": 2,
+            "profileHash": "sha256:1de1fc1de40e6760288f70d1",
+            "reviewed": false
+          },
+          {
+            "sku": "wide",
+            "name": "宽件",
+            "qty": 1,
+            "available": 1,
+            "profileVersion": 1,
+            "profileHash": "sha256:a901bc4b6590c86afb528486",
+            "reviewed": true
+          }
+        ],
+        "claims": [],
+        "idempotentKeys": [],
+        "events": [
+          {
+            "at": "2026-12-06T12:01:00.198Z",
+            "type": "profile_changed",
+            "piece": "thin",
+            "version": 2,
+            "hash": "sha256:1de1fc1de40e6760288f70d1"
+          },
+          {
+            "at": "2026-12-06T12:01:00.213Z",
+            "type": "claim_blocked_review",
+            "key": "GATE-THIN-AFTER-REVIEW",
+            "window": "乙模领件窗口（截面复核后）",
+            "piece": "thin",
+            "mold": "yi",
+            "profileVersion": 2,
+            "profileHash": "sha256:1de1fc1de40e6760288f70d1"
+          },
+          {
+            "at": "2026-12-06T12:01:00.228Z",
+            "type": "claim_blocked_review",
+            "key": "GATE-THIN-AFTER-REVIEW",
+            "window": "乙模领件窗口（截面复核后）",
+            "piece": "thin",
+            "mold": "yi",
+            "profileVersion": 2,
+            "profileHash": "sha256:1de1fc1de40e6760288f70d1"
+          }
+        ]
+      },
+      "review": {
+        "ok": true,
+        "action": "review",
+        "piece": "thin",
+        "profileVersion": 2,
+        "profileHash": "sha256:1de1fc1de40e6760288f70d1",
+        "reviewedBy": "复核员（演示身份）"
+      },
+      "claimPassedAfterReview": {
+        "ok": true,
+        "status": "claimed",
+        "claimId": "CLM-A0025EBE",
+        "key": "GATE-THIN-AFTER-REVIEW",
+        "window": "乙模领件窗口（截面复核后）",
+        "piece": "thin",
+        "pieceName": "细件",
+        "mold": "yi",
+        "moldName": "乙模",
+        "at": "2026-12-06T12:01:00.277Z",
+        "deducted": 1,
+        "remaining": 0,
+        "profileVersion": 2,
+        "profileHash": "sha256:1de1fc1de40e6760288f70d1",
+        "profileSnapshot": {
+          "version": 2,
+          "hash": "sha256:1de1fc1de40e6760288f70d1",
+          "reviewed": true,
+          "reviewedBy": "实测轮廓基线复核",
+          "reviewedAt": "2026-12-06T12:01:00.182Z",
+          "reviewNote": "任务书实测轮廓结论有效，作为本次配模依据",
+          "contour": {
+            "sku": "thin",
+            "name": "细件",
+            "direction": "指定方向（工作台选定的拔模方向）",
+            "measured": "细件实测轮廓（演练：18mm 附近截面量点被修改）",
+            "fit": {
+              "jia": true,
+              "yi": true
+            },
+            "scratch": {
+              "jia": "none",
+              "yi": "none"
+            },
+            "revisionNote": "截面改过，待复核"
+          },
+          "review": {
+            "by": "复核员（演示身份）",
+            "at": "2026-12-06T12:01:00.261Z",
+            "note": "按指定方向重新校核改过的六道截面，收回量未超允许偏差，无新增卡口，复核通过准予领件",
+            "hash": "sha256:1de1fc1de40e6760288f70d1",
+            "version": 2
+          }
+        },
+        "consequence": "细件沿指定方向抽出，不留擦痕",
+        "replay": false
+      },
+      "profileChangedAfterPick": {
+        "ok": true,
+        "action": "set-profile",
+        "piece": "thin",
+        "name": "细件",
+        "profileVersion": 3,
+        "profileHash": "sha256:84b6eb69f1a4960c4901df53",
+        "reviewed": false
+      },
+      "replayAfterPick": {
+        "ok": true,
+        "status": "claimed",
+        "claimId": "CLM-A0025EBE",
+        "key": "GATE-THIN-AFTER-REVIEW",
+        "window": "乙模领件窗口（截面复核后）",
+        "piece": "thin",
+        "pieceName": "细件",
+        "mold": "yi",
+        "moldName": "乙模",
+        "at": "2026-12-06T12:01:00.277Z",
+        "deducted": 1,
+        "remaining": 0,
+        "profileVersion": 2,
+        "profileHash": "sha256:1de1fc1de40e6760288f70d1",
+        "profileSnapshot": {
+          "version": 2,
+          "hash": "sha256:1de1fc1de40e6760288f70d1",
+          "reviewed": true,
+          "reviewedBy": "实测轮廓基线复核",
+          "reviewedAt": "2026-12-06T12:01:00.182Z",
+          "reviewNote": "任务书实测轮廓结论有效，作为本次配模依据",
+          "contour": {
+            "sku": "thin",
+            "name": "细件",
+            "direction": "指定方向（工作台选定的拔模方向）",
+            "measured": "细件实测轮廓（演练：18mm 附近截面量点被修改）",
+            "fit": {
+              "jia": true,
+              "yi": true
+            },
+            "scratch": {
+              "jia": "none",
+              "yi": "none"
+            },
+            "revisionNote": "截面改过，待复核"
+          },
+          "review": {
+            "by": "复核员（演示身份）",
+            "at": "2026-12-06T12:01:00.261Z",
+            "note": "按指定方向重新校核改过的六道截面，收回量未超允许偏差，无新增卡口，复核通过准予领件",
+            "hash": "sha256:1de1fc1de40e6760288f70d1",
+            "version": 2
+          }
+        },
+        "consequence": "细件沿指定方向抽出，不留擦痕",
+        "replay": true,
+        "replayedAt": "2026-12-06T12:01:00.322Z"
+      },
+      "finalSummary": {
+        "ok": true,
+        "ledger": "/tmp/peimao-ledgers/gate.json",
+        "pieces": [
+          {
+            "sku": "thin",
+            "name": "细件",
+            "qty": 1,
+            "available": 0,
+            "profileVersion": 3,
+            "profileHash": "sha256:84b6eb69f1a4960c4901df53",
+            "reviewed": false
+          },
+          {
+            "sku": "wide",
+            "name": "宽件",
+            "qty": 1,
+            "available": 1,
+            "profileVersion": 1,
+            "profileHash": "sha256:a901bc4b6590c86afb528486",
+            "reviewed": true
+          }
+        ],
+        "claims": [
+          {
+            "claimId": "CLM-A0025EBE",
+            "key": "GATE-THIN-AFTER-REVIEW",
+            "window": "乙模领件窗口（截面复核后）",
+            "piece": "thin",
+            "mold": "yi",
+            "at": "2026-12-06T12:01:00.277Z",
+            "profileHash": "sha256:1de1fc1de40e6760288f70d1",
+            "profileVersion": 2
+          }
+        ],
+        "idempotentKeys": [
+          "GATE-THIN-AFTER-REVIEW"
+        ],
+        "events": [
+          {
+            "at": "2026-12-06T12:01:00.198Z",
+            "type": "profile_changed",
+            "piece": "thin",
+            "version": 2,
+            "hash": "sha256:1de1fc1de40e6760288f70d1"
+          },
+          {
+            "at": "2026-12-06T12:01:00.213Z",
+            "type": "claim_blocked_review",
+            "key": "GATE-THIN-AFTER-REVIEW",
+            "window": "乙模领件窗口（截面复核后）",
+            "piece": "thin",
+            "mold": "yi",
+            "profileVersion": 2,
+            "profileHash": "sha256:1de1fc1de40e6760288f70d1"
+          },
+          {
+            "at": "2026-12-06T12:01:00.228Z",
+            "type": "claim_blocked_review",
+            "key": "GATE-THIN-AFTER-REVIEW",
+            "window": "乙模领件窗口（截面复核后）",
+            "piece": "thin",
+            "mold": "yi",
+            "profileVersion": 2,
+            "profileHash": "sha256:1de1fc1de40e6760288f70d1"
+          },
+          {
+            "at": "2026-12-06T12:01:00.261Z",
+            "type": "profile_reviewed",
+            "piece": "thin",
+            "by": "复核员（演示身份）",
+            "note": "按指定方向重新校核改过的六道截面，收回量未超允许偏差，无新增卡口，复核通过准予领件",
+            "version": 2,
+            "hash": "sha256:1de1fc1de40e6760288f70d1"
+          },
+          {
+            "at": "2026-12-06T12:01:00.277Z",
+            "type": "claim_ok",
+            "claimId": "CLM-A0025EBE",
+            "key": "GATE-THIN-AFTER-REVIEW",
+            "window": "乙模领件窗口（截面复核后）",
+            "piece": "thin",
+            "mold": "yi"
+          },
+          {
+            "at": "2026-12-06T12:01:00.293Z",
+            "type": "profile_changed",
+            "piece": "thin",
+            "version": 3,
+            "hash": "sha256:84b6eb69f1a4960c4901df53"
+          }
+        ]
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "甲窗口并发领宽件成功（宽件→甲模，可交样但留痕）",
+      "pass": true,
+      "detail": "claimId=CLM-F843859F"
+    },
+    {
+      "name": "乙窗口并发领细件成功（细件→乙模，两模皆可）",
+      "pass": true,
+      "detail": "claimId=CLM-F6D1DE9F"
+    },
+    {
+      "name": "甲重试为幂等重放且返回同一凭证",
+      "pass": true,
+      "detail": "CLM-F843859F / replay=true"
+    },
+    {
+      "name": "乙重试为幂等重放且返回同一凭证",
+      "pass": true,
+      "detail": "CLM-F6D1DE9F / replay=true"
+    },
+    {
+      "name": "库存各只扣一次：细件/宽件 available 均为 0",
+      "pass": true,
+      "detail": "thin=0/1, wide=0/1"
+    },
+    {
+      "name": "台账恰好两条成功领件、两个幂等键",
+      "pass": true,
+      "detail": "claims=2"
+    },
+    {
+      "name": "同一件并发领取仅一个窗口成功（一件只归一模）",
+      "pass": true,
+      "detail": "winner=A, conflictCode=PIECE_ALREADY_CLAIMED"
+    },
+    {
+      "name": "争抢败者重试仍得到占用冲突且库存未二次扣减",
+      "pass": true,
+      "detail": "retryCode=PIECE_ALREADY_CLAIMED, claims=1"
+    },
+    {
+      "name": "截面改过未复核时领件被拦截（SECTION_NEEDS_REVIEW）且不扣库存",
+      "pass": true,
+      "detail": "code=SECTION_NEEDS_REVIEW, v2, blocked期available=1"
+    },
+    {
+      "name": "拦截后重试仍是同一复核门结果（无副作用）",
+      "pass": true,
+      "detail": "code=SECTION_NEEDS_REVIEW"
+    },
+    {
+      "name": "复核签发后同一请求可领件成功并扣减一次",
+      "pass": true,
+      "detail": "claimId=CLM-A0025EBE, reviewBy=复核员（演示身份）"
+    },
+    {
+      "name": "领件凭证固化原轮廓：快照哈希等于领件时哈希，且不同于后续改后的主轮廓",
+      "pass": true,
+      "detail": "issued=sha256:1de1fc1de40e…, current=sha256:84b6eb69f1a4…"
+    }
+  ],
+  "finishedAt": "2026-12-06T12:01:00.325Z",
+  "allPassed": true,
+  "decision": {
+    "title": "试抽件配模结论（甲乙两模同班各一件，库存细件/宽件各一，不可拆用、一件只归一模）",
+    "adopted": {
+      "rule": "最受限件先配：宽件按实测轮廓仅能过甲模，强制配甲；两模皆可的细件配乙。这是唯一让甲乙同班都试完一件的合法匹配。",
+      "assignments": [
+        {
+          "mold": "甲模",
+          "piece": "宽件",
+          "compatibility": "仅甲模可沿指定方向抽出；能交样",
+          "consequence": "会留擦痕——甲模今晚送展，送展前须检查留痕并抛光/处置或由展务书面确认带痕交样",
+          "wait": false
+        },
+        {
+          "mold": "乙模",
+          "piece": "细件",
+          "compatibility": "细件两模均可沿指定方向抽出",
+          "consequence": "不留擦痕，本班正常试完",
+          "wait": false
+        }
+      ],
+      "inventoryAfter": {
+        "thin": 0,
+        "wide": 0
+      },
+      "moldsWaiting": [],
+      "moldsMarked": [
+        "甲模（宽件试抽留痕）"
+      ]
+    },
+    "alternativePlanB": {
+      "trigger": "若甲模送展要求表面零擦痕且来不及处理",
+      "assignment": {
+        "甲模": "细件（不留擦痕，干净送展）",
+        "乙模": "无合法件——宽件仅能过甲、细件已归甲且不可拆用"
+      },
+      "result": "乙模要等：等补一件乙模可沿指定方向抽出的件，或截面复核/修模后宽件轮廓满足乙模再试",
+      "cost": "本班无法两模都试完，须车间知悉并调整排班/展期安排"
+    },
+    "processRules": [
+      "截面改过先在拔模校核按指定方向复核并由复核员签发，再领件；本次基线为初始快照未改动，放行。",
+      "领件凭证保存轮廓快照，领走的件保留原轮廓，后续截面修改不追溯。",
+      "两窗口并发以请求号幂等键 + 台账原子锁/条件扣减保证一件只归一模。",
+      "同请求号重试返回首次凭证，不重复扣库存；前置拒绝不扣减。"
+    ]
+  },
+  "artifacts": {
+    "decisionNote": "/workspace/配模方案.md",
+    "voucher": "/workspace/配模领件凭证.json",
+    "coreTool": "/workspace/tools/pickup-core.mjs",
+    "runner": "/workspace/tools/run-peimao.mjs",
+    "runtimeLedgersDir": "/tmp/peimao-ledgers"
+  }
+}
